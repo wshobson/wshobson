@@ -1,6 +1,6 @@
 # Seth Hobson
 
-## Senior Applied AI Engineer | Agentic Systems Architect: MCP Gateways, Agent Harnesses, LLM Evals | Creator of a 41k-star open-source agent plugin marketplace
+## Senior Applied AI Engineer | Agentic Systems Architect: MCP Gateways, Agent Harnesses, LLM Evals
 
 Hello! I'm Seth Hobson, a software engineer with more than 15 years of experience building data applications, services, and distributed systems, mostly in finance and AI. I now build tools for AI coding agents and financial products, and I write about the infrastructure that AI agents run on.
 

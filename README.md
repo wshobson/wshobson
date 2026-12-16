@@ -10,6 +10,7 @@ Hello! I'm Seth Hobson, a software engineer with more than 15 years of experienc
 [![Personal Site](https://img.shields.io/badge/Personal_Site-1f2937?style=for-the-badge&logo=rss&logoColor=white)](https://sethhobson.com)
 [![Major 7 Apps](https://img.shields.io/badge/Major_7_Apps-111827?style=for-the-badge&logoColor=white)](https://major7apps.com/)
 [![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://swappingsymbols.substack.com/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/wshobson)
 
 ### 💼 Professional experience
 
@@ -52,6 +53,14 @@ Live market data for the big screen. A native tvOS app that puts market moves, s
 Learn SQL performance from real execution plans. Interactive exercises are graded by running your actual queries, and result correctness and plan efficiency both count.
 
 The [query plan visualizer](https://queryplan.dev/tool) is free, and you don't need an account to use it.
+
+### 🧠 Models
+
+#### [Boole 4B](https://huggingface.co/wshobson/Boole-4B)
+
+An open-weights decision model for classification, routing, and guard rules.
+
+You give Boole 4B a text or a JSON value and typed questions, and it returns a probability for every answer in one forward pass. A question can ask for one option from a list you define, a yes or no, or a rating on a scale you describe. It is a full fine-tune of Qwen3.5-4B, trained on public data with licenses that allow commercial use, and the weights are open under the Apache 2.0 license. Boole 4B scores 66.27 on the public Decision Index in a complete run with the board's own kit, and the [run files](https://huggingface.co/datasets/wshobson/boole-decision-index-results) are public.
 
 ### 🚀 Open source projects
 

@@ -74,7 +74,7 @@ You install only the plugins you need, and each plugin loads only its own files 
 
 An MCP server for market data analysis, screening, and backtesting that works with any MCP client.
 
-The server runs on your own machine, and its core tools for market data, technical analysis, stock screening, and portfolio tracking don't need an API key. Optional extras add strategy backtesting and research that uses an LLM. [Project overview](https://sethhobson.com/projects/maverick-mcp/)
+The server runs on your own machine, and its core tools don't need an API key. They cover market data, options chains, earnings, SEC filings, technical analysis, stock screening, and portfolio tracking, and you can import positions from a broker's CSV file. Optional extras add strategy backtesting and research that uses an LLM. You can install it from [PyPI](https://pypi.org/project/maverick-stock-mcp/). [Project overview](https://sethhobson.com/projects/maverick-mcp/)
 
 #### [Pensyve](https://github.com/major7apps/pensyve) ![GitHub stars](https://img.shields.io/github/stars/major7apps/pensyve?style=social)
 
